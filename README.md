@@ -1,21 +1,18 @@
+# bigsk1 portfolio
 
-## bigsk1's portfolio website 💻
+A portfolio of self-hosted AI, private desktop software, browser extensions, and homelab projects. The site runs on React and Vite and is hosted on Vercel at [portfolio.bigsk1.com](https://portfolio.bigsk1.com/).
 
-Built with:
-- ThreeJS - a powerful 3D graphics library for rendering and animating the 3D model
-- React Three Fiber - a popular library for creating 3D graphics with ThreeJS in React
-- TailwindCSS - a popular utility-first CSS styling framework
-- Framer Motion - the most popular library used to bring your React website to life with animations
+## Development
 
-## Contact 
+Use Node.js 24.
 
-X =  @bigsk1_com
+```sh
+npm ci
+npm run dev
+```
 
----
+Run `npm run build` to build into `dist/` and `npm run preview` to serve that build locally. No environment variables are required.
 
+Edit [src/projects.js](src/projects.js) to update the featured project, gallery, or timeline. The intro and About text are in [src/App.jsx](src/App.jsx). Colours and fonts are defined as custom properties at the top of [src/index.css](src/index.css); the site uses plain CSS with no Tailwind. Project images are local WebP copies of public project screenshots or listing artwork from the linked repositories and Mozilla Add-ons. The Voice Chat AI star milestone reflects the public GitHub count in December 2026.
 
-![Image](https://github.com/user-attachments/assets/b10d9dc6-d01b-4d52-b28d-136ade75b92f)
-
-
-## Credits for website template
-[https://github.com/adrianhajdin/project_3D_developer_portfolio](https://github.com/adrianhajdin/project_3D_developer_portfolio)
+The original site used [Adrian Hajdin's 3D portfolio template](https://github.com/adrianhajdin/project_3D_developer_portfolio).
