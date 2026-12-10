@@ -3,11 +3,14 @@ import proxy from "./images/container-proxy.webp";
 import mouse from "./images/easy-mouse.webp";
 import gpu from "./images/gpu-monitor.webp";
 import jarvis from "./images/jarvis.webp";
+import localRealtime from "./images/local-realtime.webp";
+import parakeet from "./images/parakeet.webp";
+import promptGuard from "./images/prompt-guard.webp";
 import realtime from "./images/realtime-ui.webp";
 import crawl from "./images/supa-crawl.webp";
+import tokenSpeed from "./images/token-speed.webp";
 import voice from "./images/voice-chat.webp";
 import messenger from "./images/whatsup.webp";
-import video from "./images/yt-webui.webp";
 
 export const github = "https://github.com/bigsk1";
 export const website = "https://bigsk1.com/";
@@ -25,6 +28,16 @@ export const featured = {
 };
 
 export const projects = [
+  {
+    name: "Token Speed",
+    repo: "token-speed",
+    type: "Desktop app",
+    description:
+      "See what a tokens-per-second figure looks like. Type a number from a hardware review and a reply streams in at that rate, alone or side by side with other speeds.",
+    tags: ["Windows", "macOS", "Linux"],
+    image: tokenSpeed,
+    alt: "Token Speed artwork comparing a reply streaming at 15 and at 150 tokens per second",
+  },
   {
     name: "WhatsUp",
     repo: "whatsup",
@@ -44,6 +57,36 @@ export const projects = [
     tags: ["Windows", "LAN", "Input sharing"],
     image: mouse,
     alt: "Easy Mouse Connect settings showing two paired Windows PCs",
+  },
+  {
+    name: "Prompt Guard",
+    repo: "prompt-guard",
+    type: "AI security service",
+    description:
+      "An API that scores untrusted text for prompt injection. Send it a web page, email, or tool output and it returns a score and whether that score crossed your threshold.",
+    tags: ["Python", "FastAPI", "Docker"],
+    image: promptGuard,
+    alt: "Prompt Guard artwork showing a scan request and its scored response",
+  },
+  {
+    name: "Parakeet STT",
+    repo: "parakeet",
+    type: "Speech-to-text server",
+    description:
+      "Run NVIDIA Parakeet on your own machine with Docker. It serves an OpenAI-compatible transcription endpoint, so existing apps can use it in place of the cloud.",
+    tags: ["Python", "NVIDIA", "Docker"],
+    image: parakeet,
+    alt: "Parakeet STT artwork showing an audio file transcribed to a JSON response",
+  },
+  {
+    name: "Local Realtime",
+    repo: "realtime",
+    type: "Voice AI",
+    description:
+      "A GPU deployment of Hugging Face's speech-to-speech pipeline behind an OpenAI Realtime-compatible API. Speech recognition, the language model, and speech synthesis all stay local.",
+    tags: ["Faster Whisper", "Ollama", "Qwen3-TTS"],
+    image: localRealtime,
+    alt: "Local Realtime web client showing a voice conversation and voice settings",
   },
   {
     name: "Supa Crawl Chat",
@@ -110,16 +153,6 @@ export const projects = [
     image: realtime,
     alt: "OpenAI Realtime UI showing the chat and tool configuration panels",
   },
-  {
-    name: "YT-DLP Web UI",
-    repo: "yt-webui",
-    type: "Self-hosted web app",
-    description:
-      "Use yt-dlp from a browser to download video or audio from supported sites and manage downloads on your own server.",
-    tags: ["yt-dlp", "Python", "Docker"],
-    image: video,
-    alt: "YT-DLP Web UI showing its download interface",
-  },
 ];
 
 export const timeline = [
@@ -127,9 +160,11 @@ export const timeline = [
     date: "2026",
     title: "Desktop apps and local AI services",
     description:
-      "Built WhatsUp, Easy Mouse Connect, and Bookmark Plus. Expanded local AI work with self-hosted speech synthesis and document parsing.",
+      "Built WhatsUp, Easy Mouse Connect, Bookmark Plus, and Token Speed. Expanded local AI work with self-hosted speech recognition, speech synthesis, and document parsing.",
     repos: [
       ["whatsup", "WhatsUp"],
+      ["token-speed", "Token Speed"],
+      ["parakeet", "Parakeet STT"],
       ["Qwen3-TTS-Openai-Fastapi", "Qwen3 TTS"],
       ["ovis-fastapi", "OvisOCR2"],
     ],
@@ -149,7 +184,7 @@ export const timeline = [
     date: "2024",
     title: "First public releases",
     description:
-      "Released Voice Chat AI, YT-DLP Web UI, and GPU Monitor.",
+      "Released Voice Chat AI and GPU Monitor.",
     repos: [
       ["voice-chat-ai", "Voice Chat AI"],
       ["gpu-monitor", "GPU Monitor"],
